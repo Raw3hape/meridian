@@ -1,0 +1,15 @@
+node_modules/
+screenshots/
+artifacts/
+.grok/
+.vercel/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+AGENTS.md
+AGENTS.project.md
+GAME_CONTRACT.md
+scripts/play-*.mjs
+scripts/sim-*.ts
